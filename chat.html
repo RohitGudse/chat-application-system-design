@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Application</title>
+   
+    <link rel="stylesheet" href="./chat.css">
+</head>
+
+<body>
+
+    <div class="chat-app">
+        <!-- Header -->
+        <div class="chat-header">
+            <h2>💬 Chat Application</h2>
+            <span class="status">Online</span>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-body" id="chatBody">
+            <div class="message bot">
+                <p>Hello 👋 How can I help you?</p>
+                <span class="time">10:00 AM</span>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-footer">
+            <input type="text" id="messageInput" placeholder="Type your message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="./chat.js">
+
+    </script>
+</body>
+
+</html>
